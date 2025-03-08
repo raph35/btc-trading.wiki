@@ -1,0 +1,1 @@
+Raph's software. Copyrights 2025
